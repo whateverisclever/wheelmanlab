@@ -1,0 +1,48 @@
+WheelMan Lab — Source-Available License (All Rights Reserved — View & Audit Only)
+
+Copyright (c) 2026 whateverisclever
+All Rights Reserved.
+
+1. PURPOSE OF PUBLIC VISIBILITY
+This repository is made publicly visible strictly for transparency, security
+verification, and independent code auditing of WheelMan Lab (https://wheelmanlab.com).
+It is a Source-Available repository, NOT an open-source license granting reuse rights.
+
+2. PERMITTED ACTIONS (VIEW & AUDIT ONLY)
+You are permitted ONLY to:
+  a) View, read, and inspect the source code, documentation, and assets in this
+     repository to verify WheelMan Lab's behavior, privacy guarantees, and security.
+  b) Clone and run the build or automated test suite locally on your own machine
+     solely for personal security auditing or verifying that the published site
+     matches this source code.
+  c) Submit bug reports, security advisories, or feature feedback through this
+     repository's official issue or private vulnerability reporting channels.
+
+3. PROHIBITED ACTIONS
+Without prior explicit written permission from the copyright holder (whateverisclever),
+you may NOT:
+  a) Copy, reproduce, modify, adapt, translate, or create derivative works from
+     any portion of this codebase, data catalog, physics engine, UI, or artwork.
+  b) Redistribute, sublicense, sell, rent, lease, or publicly host this software
+     or any substantial portion of it—whether commercially or non-commercially.
+  c) Extract, scrape, or incorporate the tuning algorithms, visual schematics,
+     telemetry bridge, or UI components into another product, app, or service.
+
+4. BRAND & TRADEMARK RESERVATION
+The name "WheelMan Lab", associated branding, visual identity, and the domain
+"wheelmanlab.com" are reserved by whateverisclever. Nothing in this license grants
+permission to use the WheelMan Lab name or branding in a way that implies official
+endorsement, affiliation, or impersonation.
+
+5. UNOFFICIAL COMMUNITY TOOL DISCLAIMER
+WheelMan Lab is an independent, unofficial community tool created for players of
+Forza Horizon 6. It is not affiliated with, endorsed by, sponsored by, or connected
+to Microsoft Corporation, Xbox Game Studios, or Playground Games. All third-party
+game titles, vehicle trademarks, and brand names belong to their respective owners.
+
+6. NO WARRANTY
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE
+OR INSPECTION OF THIS SOFTWARE.
